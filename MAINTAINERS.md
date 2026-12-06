@@ -62,7 +62,7 @@ This list is automatically generated from GitHub repository contributor data.
 - [@mmw1984](https://github.com/mmw1984)
 - [@nishilchavda](https://github.com/nishilchavda)
 - [@nxfu](https://github.com/nxfu)
-- [@steeben](https://github.com/steeben)
+- [@shteeeb](https://github.com/shteeeb)
 - [@wkawa-dev](https://github.com/wkawa-dev)
 - [@yxyydev](https://github.com/yxyydev)
 - [@nimalanrao](https://github.com/nimalanrao)
